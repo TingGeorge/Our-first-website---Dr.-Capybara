@@ -1,0 +1,1 @@
+chmod -R 777 "/Applications/XAMPP/xamppfiles/htdocs/Final_Capybara_AI_Project/Unified_User_Data"

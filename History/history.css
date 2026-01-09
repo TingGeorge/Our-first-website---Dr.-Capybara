@@ -1,0 +1,182 @@
+body {
+    overflow: hidden;
+    background-color: #d6ae95;
+    font-family: "Open Sans", sans-serif;
+    margin: 0px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.control_bar {
+    width: 100vw;
+    height: calc(8vh - 3px);
+    min-height: 50px;  /* Changed Flag */
+    display: flex;
+    align-items: center;
+    border: 0px;
+    border-bottom: 3px solid black;
+    margin: 0px;
+}
+
+.mark_part {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 30%;
+    min-width: 300px;  /* Changed Flag */
+    height: 100%;
+}
+#capy_logo {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 0px;
+    border-radius: 50%;
+    margin: 10px;
+}
+#logo_text {
+    font-weight: 700;
+}
+
+.toggle_part {
+    width: 40%;
+    min-width: 10px;  /* Changed Flag */
+    height: 100%;
+}
+
+.button_part {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 30%;
+    min-width: 400px;  /* Changed Flag */
+    height: 100%;
+}
+#new_chat_btn, #health_data_btn, #sign_out_btn {
+    width: 100px;
+    height: 30px;
+    border: 0px;
+    border-radius: 20px;
+    background-color: #ede7e2;
+    font-weight: 500;
+}
+#new_chat_btn:hover, #health_data_btn:hover, #sign_out_btn:hover {
+    background-color: #d9d3cf;
+}
+
+main {
+    width: 100vw;
+    height: calc(92vh - 3px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left {
+    width: 50%;
+    min-width: 350px;  /* Changed Flag */
+    height: 100%;
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right {
+    width: 50%;
+    min-width: 350px;  /* Changed Flag */
+    height: 100%;
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 60%;
+    min-width: 300px;  /* Changed Flag */
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+}
+
+.title {
+    display: block;
+    text-align: center;
+    width: 90%;
+    height: 50px;
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 5%;
+    padding-bottom: 2%;
+    color: #141414;
+    border-bottom: 1px solid #141414;
+}
+.history_list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    height: 85%;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    height: 50px;
+    flex-shrink: 0;  /* Prevents the list items from shrinking */
+    border: 0px;
+    border-radius: 5px;
+    background-color: #f0f0f0f0;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #141414;
+    position: relative;
+}
+.list:hover {
+    background-color: #c5f6fc;
+    transform: scale(1.05);
+    transition: transform 0.15s ease-in-out;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+.list span {
+    display: inline-block;
+    text-align: center;
+    line-height: 50px; /* Aligns the text vertically in the middle of the list item */
+    width: calc(100% - 80px);
+    height: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    overflow-x: hidden;
+    white-space: nowrap;  /* Prevents text from wrapping & Keeps the text on one line */
+    text-overflow: ellipsis;
+}
+.delete_chat, .delete_interactive {
+    width: 30px;
+    height: 30px;
+    border: 0px;
+    border-radius: 50%;
+    background-color: transparent;
+    color: #141414;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+}
+.delete_chat:hover, .delete_interactive:hover {
+    background-color: #b2b1b0;
+    transform: scale(1.05);
+    transition: transform 0.15s ease-in-out;
+}

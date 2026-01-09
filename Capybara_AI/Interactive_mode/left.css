@@ -1,0 +1,157 @@
+button {
+    cursor: pointer;
+}
+
+.content {
+    width: 100%;
+    height: 90vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#human_model {
+    background-color: #dbdbdb;
+    border: 2px solid #dbdbdb;
+    border-radius: 20px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    width: 100%;
+    min-width: 600px;  /* Changed Flag */
+    height: calc(100% - 4px);
+    min-height: 650px;  /* Changed Flag */
+    position: relative;
+}
+
+.point {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border: 0px;
+    border-radius: 50%;
+    background-color: rgb(0, 200, 255);
+    position: relative;
+    --min-hotspot-opacity: 0;  
+}
+.point:focus {
+    box-shadow: 0px 0px 0px 4px rgba(0, 200, 255, 0.574);
+}
+
+.point .annotations {
+    display: none;
+    background-color: rgb(66, 164, 235);
+    width: 100px;
+    height: auto;
+    border: 0px;
+    border-radius: 10px;
+    padding: 10px;
+    position: absolute;
+    left: 10px;
+    bottom: 15px;
+}
+.point_name {
+    display: block;
+    width: 100%;
+    height: 20px;
+    text-align: center;
+}
+.delete_btn {
+    background-color: rgb(232, 240, 240);
+    display: block;
+    width: 100%;
+    height: 20px;
+    border: 0px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.point.selected .annotations {
+    display: block;
+}
+#human_model.has_selection .point:not(.selected) {
+    display: none;
+}
+
+.button_control {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: auto;
+    height: 40px;
+    border: 0px;
+    border-radius: 30px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    padding: 2px 15px;
+}
+#title {
+    font-size: 15px;
+    font-weight: bold;
+}
+#add_point {
+    width: 100px;
+    height: 30px;
+    border: 0px;
+    border-radius: 20px;
+    background-color: rgb(66, 164, 235);
+    color: #ffffff;
+    font-weight: 550;
+}
+#delete_all_point {
+    width: 100px;
+    height: 30px;
+    border: 0px;
+    border-radius: 20px;
+    background-color: rgba(235, 66, 66, 0.72);
+    color: #ffffff;
+    font-weight: 550;
+}
+#add_point.edit-mode {
+    background-color: #54e963;
+}
+#add_point:hover {
+    background-color: rgba(66, 164, 235, 0.72);
+}
+#add_point.edit-mode:hover {
+    background-color: rgba(84, 233, 99, 0.72);
+}
+#delete_all_point:hover {
+    background-color: rgba(235, 66, 66, 0.52);
+}
+
+.button_control_select {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 0px;
+    border-radius: 50%;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 2px;
+}
+#screenshot_img {
+    border: 2px solid #f1f1f1;
+    border-radius: 50%;
+    margin: 0px;
+    cursor: pointer;
+}
+#screenshot_img:hover {
+    opacity: 0.72;
+}
+#screenshot_img.took {
+    border: 2px solid #48b1e1;
+    box-shadow: #48b1e1ff 1px 1px 10px;
+}
+#screenshot_img.add_mode:hover {
+    cursor: not-allowed;
+}

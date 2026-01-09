@@ -1,0 +1,81 @@
+body {
+    overflow: hidden;
+    background-color: #d6ae95;
+    font-family: "Open Sans", sans-serif;
+    margin: 0px;
+}
+
+iframe {
+    display: block;
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+    width: 100vw;
+    height: 92vh;
+    overflow: hidden;
+}
+
+button {
+    cursor: pointer;
+}
+
+.control_bar {
+    width: 100vw;
+    height: calc(8vh - 3px);
+    min-height: 50px;  /* Changed Flag */
+    display: flex;
+    align-items: center;
+    border: 0px;
+    border-bottom: 3px solid black;
+    margin: 0px;
+}
+
+.mark_part {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 30%;
+    min-width: 300px;  /* Changed Flag */
+    height: 100%;
+}
+#capy_logo {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 0px;
+    border-radius: 50%;
+    margin: 10px;
+}
+#logo_text {
+    font-weight: 700;
+}
+
+.toggle_part {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    min-width: 300px;  /* Changed Flag */
+    height: 100%;
+}
+
+.button_part {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 30%;
+    min-width: 400px;  /* Changed Flag */
+    height: 100%;
+}
+#history_btn, #health_data_btn, #sign_out_btn {
+    width: 100px;
+    height: 30px;
+    border: 0px;
+    border-radius: 20px;
+    background-color: #ede7e2;
+    font-weight: 500;
+}
+#history_btn:hover, #health_data_btn:hover, #sign_out_btn:hover {
+    background-color: #d9d3cf;
+}

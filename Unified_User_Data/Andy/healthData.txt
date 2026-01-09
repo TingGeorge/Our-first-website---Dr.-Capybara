@@ -1,0 +1,7 @@
+<name>Andy</name>
+<sex>male</sex>
+<blood_type>A</blood_type>
+<height_cm>180</height_cm>
+<weight_kg>80</weight_kg>
+<medical_history>Asthma, Heart_Disease, Allergy</medical_history>
+<other></other>

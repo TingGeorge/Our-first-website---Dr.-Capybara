@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>History</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="history.css">
+    </head>
+    <body>
+        <header class="control_bar">
+            <div class="mark_part">
+                <img id="capy_logo" src="capybara_picture_elements/doctor_capy.png">
+                <h1 id="logo_text">Dr. Capybara</h1>
+            </div>
+            <div class="toggle_part"></div>
+            <div class="button_part">
+                <a href="../Capybara_AI/Capybara_AI.html">
+                    <button id="new_chat_btn" type="button">New Chat</button>
+                </a>
+                <a href="../medical_data/medical_data.php">
+                    <button id="health_data_btn" type="button">My Data</button>
+                </a>
+                <a href="../login/login.html">
+                    <button id="sign_out_btn" type="button">Sign out</button>
+                </a>
+            </div>
+        </header>
+
+        <main>
+            <div class="left">
+                <div class="container">
+                    <span class="title">Chat Mode</span>
+                    <div class="history_list" id="chat_history"></div>
+                </div>
+            </div>
+            <div class="right">
+                <div class="container">
+                    <span class="title">Interactive Mode</span>
+                    <div class="history_list" id="interactive_history"></div>
+                </div>
+            </div>
+        </main>
+
+        <script type="module" src="history.js"></script>
+    </body>
+</html>

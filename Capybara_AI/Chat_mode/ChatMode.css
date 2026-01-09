@@ -1,0 +1,227 @@
+body {
+    overflow: hidden;
+    background-color: #d6ae95;
+    font-family: "Open Sans", sans-serif;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    margin-top: 4vh;
+    position: relative;
+}
+
+.chat_app {
+    background-color: #fffefe;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    width: 30%;
+    min-width: 450px;  /* Changed Flag */
+    height: 90%;
+    min-height: 650px;  /* Changed Flag */
+    text-align: center;
+    border: 0px;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    z-index: 2;  /* Changed Flag */
+}
+
+.app_header {
+    width: 90%;
+    height: 5vh;
+    min-height: 40px;  /* Changed Flag */
+    border-bottom: 3px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    position: absolute;
+    top: 0;
+}
+#new_chat {
+    background-color: #afeeff;
+    width: 4vh;
+    min-width: 30px;  /* Changed Flag */
+    height: 4vh;
+    min-height: 30px;  /* Changed Flag */
+    border: 0px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5%;
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+}
+#new_chat:hover {
+    background-color: #d0dfe3c1;
+}
+#title_text {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.manipulation {
+    position: absolute;
+    bottom: 2px;
+    margin: auto;
+    width: 100%;
+    min-height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;  /* Align all items to the bottom */
+    border: 0px;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    border-top: 1px solid rgb(170, 160, 160);
+    background-color: #fffefe;
+}
+#submit_prompt {
+    background-color: #afeeff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 4vh;
+    height: 4vh;
+    border: 0px;
+    border-radius: 50%;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+#submit_prompt:hover {
+    background-color: #d0dfe3c1;
+}
+#submit_prompt:disabled {
+    background-color: #e0e0e099;
+    cursor: not-allowed;
+}
+#prompt_input {
+    background-color: #afeeff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: calc(100% - 40px - 8vh);
+    field-sizing: content;
+    min-height: 4vh;
+    max-height: 8vh;
+    border: 0px;
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top:8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    outline: none;
+    box-sizing: border-box;
+    resize: none;
+}
+
+.chat_content {
+    width: 85%;
+    height: auto;
+    max-height: calc(79vh - 24px);
+    position: absolute;
+    top: 5vh;
+    margin-top: 20px;
+    margin-left: 7.5%;
+    margin-right: 7.5%;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.user_chat, .bot_chat {
+    background-color: #c5c3c2;
+    width: calc(100% - 20px);
+    height: auto;
+    border: 0px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.user_avatar, .bot_avatar {
+    display: block;
+    width: 40px;
+    height: 40px;
+    border: 0px;
+    border-radius: 50%;
+}
+.user_saying {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    font-weight: 500;
+    overflow-x: auto;
+    scrollbar-width: none;
+    word-break: break-word;  /* Prevents long words from overflowing */
+}
+.bot_saying {
+    display: flex;
+    flex-direction: column;  /* Stack the children elements vertically (top to bottom). */
+    justify-content: center;
+    text-align: left;
+    font-weight: 500;
+    overflow-x: auto;
+    scrollbar-width: none;
+    word-break: break-word;
+}
+
+.bot_saying table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+.bot_saying th, .bot_saying td {
+    border: 1px solid #666;
+    padding: 8px;
+    text-align: left;
+}
+.bot_saying th {
+    background-color: #d0dfe3;
+}
+.bot_saying p {
+    margin: 0;
+    padding: 0;
+}
+.bot_saying ul, .bot_saying ol {
+    margin: 0;
+    padding-left: 20px;
+}
+.bot_saying pre {
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 5px;
+    overflow-x: auto;
+    margin-top: 5px;
+}
+
+.capy_thinking {
+    display: flex;
+    align-items: center;
+    overflow: auto;
+    scrollbar-width: none;
+    animation-name: thinking_animation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    color: aliceblue;
+}
+@keyframes thinking_animation {
+    0% {
+        opacity: 0.4;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0.4;
+    }
+}

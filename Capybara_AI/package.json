@@ -1,0 +1,23 @@
+{
+  "name": "capybara-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Capybara_AI.js",
+  "scripts": {
+    "screenshot": "node src/screenshot.js",
+    "groq_api": "node src/groq_api.js",
+    "ALL": "node src/screenshot.js & node src/groq_api.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "groq-sdk": "^0.37.0",
+    "mysql2": "^3.15.3",
+    "puppeteer": "^24.32.0"
+  }
+}

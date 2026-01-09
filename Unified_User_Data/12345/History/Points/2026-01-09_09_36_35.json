@@ -1,0 +1,12 @@
+[
+    {
+        "apply": true,
+        "InteractiveIndex": 1,
+        "promptWithDescription": "hi",
+        "currentModelDescription": "The location of the point on the human model is on the **collarbone** or **clavicle**. This area is located at the top of the chest, where the collarbone meets the shoulder. It is a common anatomical landmark used for reference in various medical and fitness applications. \n\nIn the provided images, the point appears to be situated on the right side of the collarbone when viewed from the front (Image 1) and is not visible from the back (Image 2), as it is located on the front of the body."
+    },
+    {
+        "position": "15.405711675399035m 145.93426734467835m 157.4996537794769m",
+        "normal": "-0.08297394498084452m 0.5434306396566174m -0.83534332123787m"
+    }
+]

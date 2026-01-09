@@ -1,0 +1,7 @@
+<name>123</name>
+<sex>male</sex>
+<blood_type>A</blood_type>
+<height_cm>4r56t</height_cm>
+<weight_kg>yuh</weight_kg>
+<medical_history>Cancer</medical_history>
+<other></other>

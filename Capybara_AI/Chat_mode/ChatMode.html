@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="ChatMode.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+            rel="stylesheet"
+        >
+
+        <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    </head>
+    <body>
+        <div class="container">
+            <div class="chat_app">
+                <div class="app_header">
+                    <span id="title_text">Chat with your doctor Capybara.</span>
+
+                    <button type="button" id="new_chat">
+                        <img src="new_chat.svg" alt="new chat" width="25px" height="25px">
+                    </button>
+                </div>
+
+                <div class="chat_content"></div>
+
+                <div class="manipulation">
+                    <textarea id="prompt_input" placeholder="ask question here"></textarea>
+
+                    <button type="button" id="submit_prompt">
+                        <img src="arrow_upward.svg" alt="submit" width="25px" height="25px">
+                    </button>
+                </div>
+            </div>
+
+            <img src="Capy_on_the_ground.png" style="width: 60vh; height: 60vh; position: absolute; left: 10px; bottom: 10px; z-index: 1; /* Changed Flag */">  
+            <img src="Capy_on_the_ground.png" style="transform: scale(-1, 1); width: 60vh; height: 60vh; position: absolute; right: 10px; bottom: 10px; z-index: 1; /* Changed Flag */">
+        </div>
+
+        <script type="module" src="ChatMode.js"></script>
+    </body>
+</html>

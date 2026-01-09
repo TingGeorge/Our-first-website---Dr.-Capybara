@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr.Capybara register</title>
+    <link href="register.css" rel="stylesheet">
+
+    <!--小眼睛引入-->
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"/>
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<body>
+    <header>
+        <div class="logo">
+            <img src="../photo/Dr.png" alt="Dr.Capypara">
+            <h1>Dr. Capybara</h1>
+        </div>
+    </header>
+    <main>
+        <!--註冊-->
+        <div class="register">
+            <form action="register.php" method="post" autocomplete="off" class="">
+            <br>
+            <b>Create your account</b>
+            <br>
+            <br>
+            <img src="../photo/human.png" alt="human">
+            <div class="register_input">
+                <br>
+                <div class="userline">
+                    <label for="Username">Username:</label>
+                    <input type="text" value="" id="Username" name="Username">
+                </div>
+                <br>
+                <br>  
+                <div class="password-container">
+                    <label for="Password">Password :</label>
+                    <div class="password-input-wrapper">
+                        <input type="password" value="" id="Password" name="Password">
+                        <i class="fas fa-eye-slash" id="togglePassword"></i>
+                    </div>
+                </div>
+            </div> 
+            <input type="submit" value="Register" class="button" onclick="return check()">
+            </form>
+        </div>    
+        <!--彈跳視窗：個人資料-->
+        <div class="info">
+            <form action="info.php" method="post" autocomplete="off">
+                <div class="info_logo">
+                    <img src="../photo/Dr.png" alt="Dr.Capypara">
+                    <div class="sen">
+                        <b>Your Information</b>
+                        <h3>We would appreciate it if you could provide further details.</h3>
+                    </div>
+                </div>
+                <br>
+                <div class="info_input">
+                    <div class="part3">
+                        <div class="part1">
+                            <div class="name">
+                                <label for="name">Name:</label>
+                                <input type="text" value="" id="name" name="name" placeholder="Enter full name">
+                            </div>
+                            <div class="blood">
+                                <label for="blood">Blood:</label>
+                                <select name="blood">
+                                    <option value="A">A</option>
+                                    <option value="B">B</option>
+                                    <option value="AB">AB</option>
+                                    <option value="O">O</option>
+                                    <option value="other">other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="part2">
+                            <div class="height">
+                                <label for="height">Height:</label>
+                                <input type="text" value="" id="height" name="height" placeholder="cm">
+                            </div>
+                            <div class="weight">
+                                <label for="weight">Weight:</label>
+                                <input type="text" value="" id="weight" name="weight" placeholder="kg">      
+                            </div>
+                        </div>
+                    </div> 
+                </div>  
+                <div class="medical_history">
+                    <div class="sex">
+                        Sex:
+                        <span class="sex_opt">
+                            <input type="radio" value="male" id="male" name="sex" checked>
+                            <label for="male" id="la_male">Male</label>
+                        </span>
+                        <span class="sex_opt">
+                            <input type="radio" value="female" id="female" name="sex"> 
+                            <label for="female" id="la_female">Female</label>
+                        </span>
+                    </div>
+                    <hr>
+                    <div class="disease">
+                        Medical History:
+                        <div class="part1_1">
+                            <div class="Asthma">
+                                <input type="checkbox" value="Asthma" id="Asthma" name="Asthma">
+                                <label for="Asthma">Asthma</label>
+                            </div>
+                            <div class="Stroke">
+                                <input type="checkbox" value="Stroke" id="Stroke" name="Stroke">
+                                <label for="Stroke">Stroke</label>
+                            </div>
+                            <div class="Cancer">
+                                <input type="checkbox" value="Cancer" id="Cancer" name="Cancer">
+                                <label for="Cancer">Cancer</label>
+                            </div>
+                            <div class="Diabetes">
+                                <input type="checkbox" value="Diabetes" id="Diabetes" name="Diabetes">
+                                <label for="Diabetes">Diabetes</label>
+                            </div>
+                        </div>
+                        <div class="part1_2">
+                            <div class="Hypertension">
+                                <input type="checkbox" value="Hypertension" id="Hypertension" name="Hypertension">
+                                <label for="Hypertension">Hypertension</label>
+                            </div>
+                            <div class="Heart_Disease">
+                                <input type="checkbox" value="Heart_Disease" id="Heart_Disease" name="Heart Disease">
+                                <label for="Heart_Disease">Heart Disease</label>
+                            </div>
+                            <div class="Allergy">
+                                <input type="checkbox" value="Allergy" id="Allergy" name="Allergy">
+                                <label for="Allergy">Allergy</label>
+                            </div>
+                            <div class="Epilepsy">
+                                <input type="checkbox" value="Epilepsy" id="Epilepsy" name="Epilepsy">
+                                <label for="Epilepsy">Epilepsy</label>
+                            </div>
+                        </div>
+                        <textarea name="other"  placeholder="more about you"></textarea>
+                    </div>  
+                </div>
+                <input type="submit" value="submit" class="info_button" onclick="return info_check()"> 
+            </form>
+        </div>
+    </main>
+    <aside>
+        <div class="left"><img src="../photo/paper_capybara.png"></div>
+        <div class="right"><img src="../photo/paper_capybara.png"></div>
+    </aside>
+
+    <!--彈跳視窗：註冊-->
+    <!--成功登入-->
+    <div class="success">
+        <h3>Register successfully</h3>
+        <button class="close">OK</button>
+    </div>
+    <!--username空的-->
+    <div class="fail_username">
+        <h3>Username can't be empty</h3>
+        <button class="close">OK</button>
+    </div>
+    <!--Password空的-->
+    <div class="fail_password">
+        <h3>Password can't be empty</h3>
+        <button class="close">OK</button>
+    </div>
+    <!--帳號重複-->
+    <div class="fail_duplicate">
+        <h3>Username already exists</h3>
+        <button class="close">OK</button>
+    </div>
+
+
+    <div class="finish_OK">
+        <h3>Data submitted successfully</h3>
+        <button class="close">OK</button>
+    </div>
+
+    <div class="finish_fail">
+        <h3>Data entry failed</h3>
+        <button class="close">OK</button>
+    </div>
+
+    <div class="modal-overlay"></div>
+    <div class="error"></div>
+
+    <script src="register.js"></script>
+
+</body>
+</html>

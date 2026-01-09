@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Capybara AI</title>
+
+        <link rel="stylesheet" href="Capybara_AI.css">
+        <link rel="stylesheet" href="toggle.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="control_bar">
+            <div class="mark_part">
+                <img id="capy_logo" src="capybara_picture_elements/doctor_capy.png">
+                <h1 id="logo_text">Dr. Capybara</h1>
+            </div>
+            <div class="toggle_part">
+                <div class="toggle_container">
+                    <input id="chat_mode" name="toggle" type="radio" style="display: none;">
+                    <label class="chooses" id="chat_text" for="chat_mode" style="opacity: 1;">Chat</label>
+
+                    <input id="interactive_mode" name="toggle" type="radio" style="display: none;">
+                    <label class="chooses" id="interactive_text" for="interactive_mode">Interactive</label>
+
+                    <div id="slide_bar"></div>
+                </div>
+            </div>
+            <div class="button_part">
+                <a href="../History/history.html">
+                    <button id="history_btn" type="button">Chats</button>
+                </a>
+                <a href="../medical_data/medical_data.php">
+                    <button id="health_data_btn" type="button">My Data</button>
+                </a>
+                <a href="../login/login.html">
+                    <button id="sign_out_btn" type="button">Sign out</button>
+                </a>
+            </div>
+        </header>
+
+        <iframe id="switch_mode" src="Chat_mode/ChatMode.html" seamless></iframe>
+
+        <script src="Capybara_AI.js"></script>
+    </body>
+</html>

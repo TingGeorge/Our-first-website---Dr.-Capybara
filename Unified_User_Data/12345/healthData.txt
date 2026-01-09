@@ -1,0 +1,7 @@
+<name>1234</name>
+<sex>male</sex>
+<blood_type>A</blood_type>
+<height_cm>123344</height_cm>
+<weight_kg>1e2w</weight_kg>
+<medical_history>Stroke, Heart_Disease, Allergy</medical_history>
+<other>1234</other>

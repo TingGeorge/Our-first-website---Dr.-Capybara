@@ -1,0 +1,7 @@
+<name>Test</name>
+<sex>male</sex>
+<blood_type>O</blood_type>
+<height_cm>180</height_cm>
+<weight_kg>70</weight_kg>
+<medical_history>Asthma, Allergy</medical_history>
+<other>I am good now!</other>

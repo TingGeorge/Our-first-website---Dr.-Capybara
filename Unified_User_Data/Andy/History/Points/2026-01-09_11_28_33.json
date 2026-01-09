@@ -1,0 +1,12 @@
+[
+    {
+        "apply": true,
+        "InteractiveIndex": 1,
+        "promptWithDescription": "I feel uncomfortable now",
+        "currentModelDescription": "The location of the point is on the **forehead**."
+    },
+    {
+        "position": "22.9948219422929m 173.24424316713905m 152.82856882370183m",
+        "normal": "-0.012268089367980992m 0.31546259200727395m -0.9488587076205348m"
+    }
+]

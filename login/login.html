@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr.Capybara login</title>
+    <link href="login.css" rel="stylesheet">
+
+    <!--小眼睛引入-->
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"/>
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="../photo/Dr.png" alt="Dr.Capypara">
+            <h1>Dr. Capybara</h1>
+        </div>
+        <a href="../register/register.html"><button type="button">Register</button></a>
+    </header>
+    <main>
+        <div class="login">
+            <form action="login.php" method="post" autocomplete="off">
+            <br>
+            <b>Log in your account</b>
+            <br> 
+            <br>
+            <img src="../photo/human.png" alt="human">
+            <div class="login_input">
+                <br>
+                <div class="userline">
+                    <label for="Username">Username:</label>
+                    <input type="text" value="" id="Username" name="Username">
+                </div>
+                <br>
+                <br>  
+                <div class="password-container">
+                    <label for="Password">Password :</label>
+                    <div class="password-input-wrapper">
+                        <input type="password" value="" id="Password" name="Password">
+                        <i class="fas fa-eye-slash" id="togglePassword"></i>
+                    </div>
+                </div>
+            </div>  
+            <input type="submit" value="Log in" class="button" onclick="return check()">
+            </form>
+        </div>
+    </main>
+    <aside>
+        <div class="left"><img src="../photo/paper_capybara.png"></div>
+        <div class="right"><img src="../photo/paper_capybara.png"></div>
+    </aside>
+    <!--成功登入-->
+    <div class="success">
+        <h3>Welcome back!</h3>
+        <button class="close">OK</button>
+    </div>
+    <!--username空的-->
+    <div class="fail_username">
+        <h3>Username can't be empty</h3>
+        <button class="close">OK</button>
+    </div>
+    <!--Password空的-->
+    <div class="fail_password">
+        <h3>Password can't be empty</h3>
+        <button class="close">OK</button>
+    </div>
+    <!--密碼錯誤-->
+    <div class="error">
+        <h3>The password you entered is incorrect</h3>
+        <button class="close">OK</button>
+    </div>
+    <!--帳號不存在-->
+    <div class="undefind">
+        <h3>The username you entered is not found</h3>
+        <button class="close">OK</button>
+    </div>
+    <div class="modal-overlay"></div>
+    <script src="login.js"></script>
+
+</body>
+</html>

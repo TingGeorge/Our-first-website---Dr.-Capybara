@@ -1,0 +1,12 @@
+[
+    {
+        "apply": true,
+        "InteractiveIndex": 3,
+        "promptWithDescription": "my heart is uncomfortable",
+        "currentModelDescription": "The point is located on the chest area of the human model. Specifically, it appears to be on the left side of the chest, which corresponds to the location of the heart. \n\nAnatomically, this region is often associated with the cardiac area or the precordial region. In medical terms, the point seems to align closely with the apex of the heart, which is typically located in the fifth intercostal space, near the mid-clavicular line. However, without more precise anatomical markers, the exact location can't be pinpointed further than the general chest area. \n\nGiven its position, if this were a clinical scenario, healthcare professionals might relate it to areas where they would listen for certain heart sounds or perform specific examinations related to cardiac function."
+    },
+    {
+        "position": "31.791471140252447m 129.20618232052243m 156.10039342471535m",
+        "normal": "0.33511948118676255m -0.3702004875989339m -0.8663985989777608m"
+    }
+]

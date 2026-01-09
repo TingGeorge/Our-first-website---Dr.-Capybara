@@ -1,0 +1,12 @@
+[
+    {
+        "apply": true,
+        "InteractiveIndex": 1,
+        "promptWithDescription": "hi",
+        "currentModelDescription": "The blue dot appears to be on the left side of the chest. Therefore, the location of the point is the left pectoral muscle or commonly referred to as the left chest."
+    },
+    {
+        "position": "31.97334581495387m 137.7077107619541m 156.8703079828599m",
+        "normal": "0.3987720822769823m 0.3418428699430987m -0.8509549216412968m"
+    }
+]
